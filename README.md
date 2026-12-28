@@ -4,9 +4,17 @@
 
 A CRM insert commits. The bridge dies before n8n receives a response. Should the workflow submit the request again? In this lab you authorize two synthetic requests, watch the first response disappear and verify that repeating its operation key leaves the CRM unchanged.
 
+## What this pre-release tests
+
+**We have not yet verified that an independent developer can install this example without help using only these instructions.** The goal of P1.7-rc.1 is to make that first external trial possible. The two reference experiments ran on one Linux host with the required image already available. If a step blocks you, report the step and a sanitized description. Keep security concerns private as described in [SECURITY.md](SECURITY.md).
+
+Hakan Demirci / Leonardo Tales Dev · [Apache-2.0](LICENSE) · [Third-party notices](THIRD_PARTY.md)
+
 ## Start from the source archive
 
-This is a local **P1.7-rc.1** candidate for review. Use synthetic data only. Read the [release notes](CHANGELOG.md) and [security limits](SECURITY.md). The first step needs neither Docker nor network access.
+Use only synthetic data. For installation or reproduction, use the two named release assets for `p1.7-rc.1`. The tag identifies the accepted source. This page on `main` includes later documentation. Never rebuild the release from `main` or use an automatic source download in place of the named archive. The [bundled changelog](CHANGELOG.md) records the earlier baseline. Read the [current security policy](SECURITY.md) before use.
+
+Compare the full tagged source commit and archive SHA-256 in the release notes with a record from the maintainer obtained through a trusted channel outside GitHub. A matching checksum alone cannot establish who supplied the file. Once you have both files and a trusted digest, the first step needs neither Docker nor network access.
 
 Use a local Linux account with nonzero UID and primary GID, Bash, GNU coreutils, GNU tar, gzip, Python 3.11+ with SQLite `deserialize`, mounted `/proc` and writable `/tmp`. Use a physical, writable directory that you own. Avoid inherited group IDs or setgid on the parent. Run directories must be owned by your UID and primary GID with mode `0700`. Spaces are fine. Avoid commas, double quotes, colons, backslashes and line breaks.
 

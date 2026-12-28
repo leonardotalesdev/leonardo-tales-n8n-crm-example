@@ -4,9 +4,17 @@
 
 İlk örnekte CRM kaydı ve kanıtı yazıldıktan sonra köprü durur. n8n yanıt alamaz. Aynı işlem yeniden iletildiğinde Gateway sonucu belirsiz tutar ve sonraki iş adımını engeller. İkinci örnek ret, değişiklik, kanıt sahipliği, bağımsız başvurular ve süre sonunu sınar.
 
+## Ön sürümün amacı
+
+**Bağımsız bir geliştiricinin yalnızca bu yönergelerle, yardım almadan kurulumu tamamlayabildiği henüz doğrulanmadı.** P1.7-rc.1 bu ilk dış denemeyi mümkün kılmak için hazırlandı. İki referans deneyi, gerekli imajın zaten bulunduğu tek bir Linux makinesinde yapıldı. Bir adımda takılırsan adım numarasını ve hassas bilgilerden arındırılmış kısa bir açıklamayı paylaş. Güvenlik konularında [özel bildirim yolunu](SECURITY.md) kullan.
+
+Hakan Demirci / Leonardo Tales Dev · [Apache-2.0](LICENSE) · [Üçüncü taraf bildirimleri](THIRD_PARTY.md)
+
 ## Kaynak arşivinden başlama
 
-Bu paket yerel inceleme için **P1.7-rc.1** adayıdır. Yalnız sentetik veri kullan. [Sürüm notlarını](CHANGELOG.md) ve [güvenlik sınırlarını](SECURITY.md) incele. İlk adım Docker ve ağ erişimi gerektirmez.
+Yalnız sentetik veri kullan. Kurulum ve yeniden üretim için `p1.7-rc.1` ön sürümünden 1. adımda adı verilen iki dosyayı indir. Etiket kabul edilen kaynağı gösterir. Bu sayfanın `main` sürümünde sonraki belge güncellemeleri bulunur. Paketi `main` üzerinden yeniden üretme. Otomatik kaynak indirmelerini dağıtım arşivinin yerine kullanma. [Paket değişiklik günlüğü](CHANGELOG.md) önceki deneyleri anlatır. Kullanımdan önce [güncel güvenlik politikasını](SECURITY.md) oku.
+
+Yayın notlarındaki tam kaynak commit kimliğini ve arşiv SHA-256 değerini bakımcının GitHub dışında, güvenilir bir kanaldan ilettiği kayıtla karşılaştır. Özet eşleşmesi tek başına kaynağın kimliğini kanıtlamaz. İki dosyayı ve güvenilir özeti aldıktan sonra ilk adım Docker ve ağ erişimi gerektirmez.
 
 Yerel Linux hesabının UID ve birincil GID değerleri sıfırdan büyük olmalı. Bash, GNU coreutils, GNU tar, gzip, Python 3.11 veya üzeri, SQLite `deserialize` desteği, bağlı `/proc` ve yazılabilir `/tmp` gerekir. Sana ait, yazılabilir, fiziksel bir dizin kullan. Üst dizinden grup mirası veya setgid gelmemeli. Koşum dizinleri kendi kullanıcına ve birincil grubuna ait, `0700` izinli olmalı. Yol boşluk içerebilir. Virgül, çift tırnak, iki nokta, ters eğik çizgi veya satır sonundan kaçın.
 
