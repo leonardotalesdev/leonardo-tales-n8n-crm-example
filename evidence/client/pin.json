@@ -1,0 +1,10 @@
+{
+  "run": "unprepared",
+  "n8n": {
+    "entryHash": "568052cd9b5c4d3799d0a19ffa6d2ce32eed72c60ba082b32640985d3503da23",
+    "node": "26.13.0",
+    "packageHash": "11228d1f28e7602dbe414cb71d7b7e9aa1f6de13443a4cc6f8f0e22773ea2dae",
+    "version": "3.4.4"
+  },
+  "imageId": "sha256:239af82b5092901ccf086942e1312a535faf6e329053ba653dad310eba119d19"
+}

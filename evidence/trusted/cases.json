@@ -1,0 +1,52 @@
+{
+  "inputs": {
+    "p14-t11": {
+      "requestId": "p14-t11",
+      "source": "hakandemirci.tech-demo",
+      "company": "Süre Deneyi",
+      "request": "Sentetik randevu talebi."
+    },
+    "p14-t02": {
+      "requestId": "p14-t02",
+      "source": "hakandemirci.tech-demo",
+      "company": "Ret Deneyi",
+      "request": "Sentetik katalog talebi."
+    },
+    "p14-t05": {
+      "requestId": "p14-t05",
+      "source": "hakandemirci.tech-demo",
+      "company": "İçerik Deneyi",
+      "request": "Sentetik teklif, adet 1."
+    },
+    "p14-t09a": {
+      "requestId": "p14-t09a",
+      "source": "hakandemirci.tech-demo",
+      "company": "Hedef Deneyi",
+      "request": "Sentetik tanıtım talebi."
+    },
+    "p14-t09b": {
+      "requestId": "p14-t09a",
+      "source": "hakandemirci.tech-demo",
+      "company": "Hedef Deneyi",
+      "request": "Sentetik tanıtım talebi."
+    },
+    "p14-t10a": {
+      "requestId": "p14-t10a",
+      "source": "hakandemirci.tech-demo",
+      "company": "Ortak Müşteri",
+      "request": "Sentetik teslimat bilgisi talebi."
+    },
+    "p14-t10b": {
+      "requestId": "p14-t10b",
+      "source": "hakandemirci.tech-demo",
+      "company": "Ortak Müşteri",
+      "request": "Sentetik eğitim bilgisi talebi."
+    }
+  },
+  "changed": {
+    "requestId": "p14-t05",
+    "source": "hakandemirci.tech-demo",
+    "company": "İçerik Deneyi",
+    "request": "Sentetik teklif, adet 9."
+  }
+}

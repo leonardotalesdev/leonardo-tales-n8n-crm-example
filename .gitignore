@@ -1,0 +1,16 @@
+/runs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.log
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.pem
+*.key
+*.tar.gz
+*.tar.gz.sha256
+.DS_Store
